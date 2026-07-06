@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mpai Mathilda Matsie — Full-Stack Developer & Data Scientist</title>
+    <meta name="description" content="Portfolio of Mpai Mathilda Matsie — B.Tech CSE graduate specializing in Web Development, Data Science, and Cybersecurity.">
+    <script>
+        (function(){var t=localStorage.getItem('portfolio-theme');if(t)document.documentElement.setAttribute('data-theme',t);})();
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,200;9..40,400;9..40,500;9..40,700&family=Playfair+Display:wght@400;600;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Scroll Progress -->
+    <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+    <!-- Background Atmosphere -->
+    <div class="atmosphere" aria-hidden="true">
+        <div class="orb orb--1"></div>
+        <div class="orb orb--2"></div>
+        <div class="orb orb--3"></div>
+    </div>
+
+    <!-- Navigation -->
+    <header class="nav-wrapper" id="navWrapper">
+        <nav class="nav container" aria-label="Primary navigation">
+            <a href="#hero" class="nav__logo">
+                <span class="nav__logo-accent">M</span> Matsie
+            </a>
+            <ul class="nav__links" id="navLinks" role="list">
+                <li><a href="#about" class="nav__link">About</a></li>
+                <li><a href="#timeline" class="nav__link">Journey</a></li>
+                <li><a href="#skills" class="nav__link">Skills</a></li>
+                <li><a href="#projects" class="nav__link">Projects</a></li>
+                <li><a href="#contact" class="nav__link">Contact</a></li>
+            </ul>
+            <div class="nav__actions">
+                <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme" title="Toggle light/dark theme">
+                    <i class="fa-solid fa-sun" id="themeIcon"></i>
+                </button>
+                <button class="nav__hamburger" id="navHamburger" aria-label="Open menu" aria-expanded="false" aria-controls="navLinks">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero -->
+        <section class="hero container" id="hero">
+            <div class="hero__content reveal">
+                <p class="hero__greeting">Hello, I'm</p>
+                <h1 class="hero__name">Mpai Mathilda<br>Matsie</h1>
+                <p class="hero__role">
+                    <span class="hero__role-static">A </span><span class="hero__role-typed" id="typedText"></span><span class="hero__role-cursor" aria-hidden="true">|</span>
+                </p>
+                <p class="hero__tagline">Bridging Web Engineering, Data Science, and Cybersecurity to build intelligent, secure digital experiences.</p>
+                <div class="hero__cta">
+                    <a href="#projects" class="btn btn--primary">View Projects</a>
+                    <a href="#contact" class="btn btn--outline">Get in Touch</a>
+                </div>
+            </div>
+            <div class="hero__visual reveal reveal--delay-1">
+                <div class="hero__photo-frame">
+                    <img src="https://z-cdn-media.chatglm.cn/files/d067066f-7a8c-4738-b9d0-caaf63b5c137.jpeg?auth_key=1883151186-b8f15846ab724e5a81fd288b7fcce553-0-18f56c9d6aca42f11cbc44d41d842c7d" alt="Mpai Mathilda Matsie — B.Tech CSE graduate" class="hero__photo" loading="eager">
+                    <div class="hero__photo-border" aria-hidden="true"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About -->
+        <section class="about section" id="about">
+            <div class="container">
+                <h2 class="section__title reveal"><span class="section__title-accent">About</span> Me</h2>
+                <div class="about__grid">
+                    <div class="about__bio glass-card reveal">
+                        <p>I am a B.Tech Computer Science Engineering graduate from PCTE group of institutes (2021–2025), originally from <strong>Lesotho</strong>. My academic and professional journey has been defined by a relentless pursuit of cross-disciplinary technical mastery — from building full-stack web applications to training deep learning models for natural language processing.</p>
+                        <p>Currently advancing into the convergence of <strong>Artificial Intelligence</strong> and <strong>Cybersecurity</strong>, I aim to develop web systems that are not only intelligent but fundamentally secure. My trilingual proficiency — English (C2), French (B1), and Sesotho (native) — enables me to collaborate effectively across diverse, global teams.</p>
+                    </div>
+                    <div class="about__stats">
+                        <div class="stat-card glass-card reveal">
+                            <span class="stat-card__number" data-count="3">0</span>
+                            <span class="stat-card__label">Technical Tracks</span>
+                        </div>
+                        <div class="stat-card glass-card reveal reveal--delay-1">
+                            <span class="stat-card__number" data-count="2">0</span>
+                            <span class="stat-card__label">Featured Projects</span>
+                        </div>
+                        <div class="stat-card glass-card reveal reveal--delay-2">
+                            <span class="stat-card__number" data-count="15">0</span>
+                            <span class="stat-card__label">Technologies</span>
+                        </div>
+                        <div class="stat-card glass-card reveal reveal--delay-3">
+                            <span class="stat-card__number" data-count="3">0</span>
+                            <span class="stat-card__label">Languages Spoken</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Timeline -->
+        <section class="timeline section" id="timeline">
+            <div class="container">
+                <h2 class="section__title reveal">My <span class="section__title-accent">Journey</span></h2>
+                <div class="timeline__track">
+                    <div class="timeline__line" aria-hidden="true"></div>
+
+                    <article class="timeline__item reveal">
+                        <div class="timeline__dot" aria-hidden="true"><span class="timeline__dot-inner"></span></div>
+                        <div class="timeline__card glass-card">
+                            <span class="timeline__period">June – July 2023</span>
+                            <h3 class="timeline__title">Web Engineering Track</h3>
+                            <p class="timeline__org">Pmass India — Web Developer Intern under Tejinder Singh</p>
+                            <p class="timeline__desc">Intensive training in PHP and MySQL, culminating in the design and development of a full-featured Recipe Application using the MERN Stack. Gained hands-on experience in RESTful API design, database modeling, and responsive front-end architecture.</p>
+                            <div class="timeline__tech">
+                                <span class="tech-badge">MongoDB</span>
+                                <span class="tech-badge">Express.js</span>
+                                <span class="tech-badge">React</span>
+                                <span class="tech-badge">Node.js</span>
+                                <span class="tech-badge">PHP</span>
+                                <span class="tech-badge">MySQL</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="timeline__item reveal">
+                        <div class="timeline__dot" aria-hidden="true"><span class="timeline__dot-inner"></span></div>
+                        <div class="timeline__card glass-card">
+                            <span class="timeline__period">January – May 2025</span>
+                            <h3 class="timeline__title">Data Science Track</h3>
+                            <p class="timeline__org">Ansh Infotech — Data Science Research Intern at Luxman</p>
+                            <p class="timeline__desc">Deep immersion into the Data Science pipeline — from exploratory analysis and feature engineering to model training and evaluation. Built a BERT-based Next Sentence Prediction system, demonstrating proficiency in transformer architectures and NLP workflows.</p>
+                            <div class="timeline__tech">
+                                <span class="tech-badge">Python</span>
+                                <span class="tech-badge">BERT</span>
+                                <span class="tech-badge">NLP</span>
+                                <span class="tech-badge">Scikit-learn</span>
+                                <span class="tech-badge">Pandas</span>
+                                <span class="tech-badge">SQL</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="timeline__item reveal">
+                        <div class="timeline__dot" aria-hidden="true"><span class="timeline__dot-inner"></span></div>
+                        <div class="timeline__card glass-card">
+                            <span class="timeline__period">2026 — Active</span>
+                            <h3 class="timeline__title">Security &amp; AI Track</h3>
+                            <p class="timeline__org">Excellence Group of Institutes — Advanced Research Track</p>
+                            <p class="timeline__desc">Currently advancing into the integration of Artificial Intelligence with Cybersecurity frameworks. Focused on building intelligent web systems that leverage AI for threat detection, secure code analysis, and automated vulnerability assessment — bridging the gap between intelligent application design and robust security posture.</p>
+                            <div class="timeline__tech">
+                                <span class="tech-badge">Cybersecurity</span>
+                                <span class="tech-badge">AI Integration</span>
+                                <span class="tech-badge">Web Security</span>
+                                <span class="tech-badge">Threat Analysis</span>
+                                <span class="tech-badge">Secure Coding</span>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills -->
+        <section class="skills section" id="skills">
+            <div class="container">
+                <h2 class="section__title reveal">Technical <span class="section__title-accent">Skills</span></h2>
+                <div class="skills__grid">
+                    <div class="skills__category glass-card reveal">
+                        <h3 class="skills__category-title"><i class="fa-solid fa-code" aria-hidden="true"></i> Web Development</h3>
+                        <div class="skills__badges">
+                            <span class="skill-pill">HTML5</span>
+                            <span class="skill-pill">CSS3</span>
+                            <span class="skill-pill">JavaScript</span>
+                            <span class="skill-pill">React</span>
+                            <span class="skill-pill">Node.js</span>
+                            <span class="skill-pill">Express.js</span>
+                            <span class="skill-pill">MongoDB</span>
+                            <span class="skill-pill">MySQL</span>
+                            <span class="skill-pill">PHP</span>
+                        </div>
+                    </div>
+                    <div class="skills__category glass-card reveal reveal--delay-1">
+                        <h3 class="skills__category-title"><i class="fa-solid fa-brain" aria-hidden="true"></i> Data Science &amp; AI</h3>
+                        <div class="skills__badges">
+                            <span class="skill-pill">Python</span>
+                            <span class="skill-pill">SQL</span>
+                            <span class="skill-pill">Pandas</span>
+                            <span class="skill-pill">NumPy</span>
+                            <span class="skill-pill">Scikit-learn</span>
+                            <span class="skill-pill">TensorFlow</span>
+                            <span class="skill-pill">BERT</span>
+                            <span class="skill-pill">NLP</span>
+                            <span class="skill-pill">Data Visualization</span>
+                        </div>
+                    </div>
+                    <div class="skills__category glass-card reveal reveal--delay-2">
+                        <h3 class="skills__category-title"><i class="fa-solid fa-shield-halved" aria-hidden="true"></i> Cybersecurity</h3>
+                        <div class="skills__badges">
+                            <span class="skill-pill">Web Security</span>
+                            <span class="skill-pill">Threat Analysis</span>
+                            <span class="skill-pill">Secure Coding</span>
+                            <span class="skill-pill">Network Security</span>
+                            <span class="skill-pill">Vulnerability Assessment</span>
+                        </div>
+                    </div>
+                    <div class="skills__category glass-card reveal reveal--delay-3">
+                        <h3 class="skills__category-title"><i class="fa-solid fa-language" aria-hidden="true"></i> Languages</h3>
+                        <div class="skills__badges">
+                            <span class="skill-pill">English — C2</span>
+                            <span class="skill-pill">French — B1</span>
+                            <span class="skill-pill">Sesotho — Native</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects -->
+        <section class="projects section" id="projects">
+            <div class="container">
+                <h2 class="section__title reveal">Featured <span class="section__title-accent">Projects</span></h2>
+                <div class="projects__grid">
+                    <article class="project-card glass-card reveal">
+                        <div class="project-card__accent" aria-hidden="true"></div>
+                        <div class="project-card__body">
+                            <span class="project-card__track">Web Engineering Track</span>
+                            <h3 class="project-card__title">Recipe App</h3>
+                            <p class="project-card__desc">A full-featured Recipe Application built on the MERN Stack. Users can browse, search, create, and manage recipes with a clean, responsive interface. The back-end serves a RESTful API with JWT-based authentication, while the front-end leverages React's component architecture for a seamless user experience.</p>
+                            <div class="project-card__tech">
+                                <span class="tech-badge">MongoDB</span>
+                                <span class="tech-badge">Express.js</span>
+                                <span class="tech-badge">React</span>
+                                <span class="tech-badge">Node.js</span>
+                                <span class="tech-badge">JWT</span>
+                                <span class="tech-badge">REST API</span>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="project-card glass-card reveal reveal--delay-1">
+                        <div class="project-card__accent" aria-hidden="true"></div>
+                        <div class="project-card__body">
+                            <span class="project-card__track">Data Science Track</span>
+                            <h3 class="project-card__title">Next Sentence Prediction using BERT</h3>
+                            <p class="project-card__desc">A machine learning system leveraging Google's BERT transformer model to predict whether a given sentence logically follows a preceding one. The project involved fine-tuning a pre-trained BERT model on custom datasets, implementing tokenization pipelines, and achieving high accuracy on evaluation benchmarks.</p>
+                            <div class="project-card__tech">
+                                <span class="tech-badge">Python</span>
+                                <span class="tech-badge">BERT</span>
+                                <span class="tech-badge">Hugging Face</span>
+                                <span class="tech-badge">PyTorch</span>
+                                <span class="tech-badge">NumPy</span>
+                                <span class="tech-badge">NLP</span>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact -->
+        <section class="contact section" id="contact">
+            <div class="container">
+                <h2 class="section__title reveal">Get in <span class="section__title-accent">Touch</span></h2>
+                <div class="contact__grid">
+                    <div class="contact__info reveal">
+                        <div class="contact__info-item glass-card">
+                            <i class="fa-solid fa-location-dot" aria-hidden="true"></i>
+                            <div>
+                                <h4>Location</h4>
+                                <p>Lesotho</p>
+                            </div>
+                        </div>
+                        <div class="contact__info-item glass-card">
+                            <i class="fa-solid fa-envelope" aria-hidden="true"></i>
+                            <div>
+                                <h4>Email</h4>
+                                <p>mpaimatsie216@email.com</p>
+                            </div>
+                        </div>
+                        <div class="contact__info-item glass-card">
+                            <i class="fa-solid fa-graduation-cap" aria-hidden="true"></i>
+                            <div>
+                                <h4>Education</h4>
+                                <p>B.Tech CSE — PCTE Group of Institutes</p>
+                            </div>
+                        </div>
+                    </div>
+                    <form class="contact__form glass-card reveal reveal--delay-1" id="contactForm" novalidate>
+                        <div class="form-group">
+                            <label for="formName">Full Name</label>
+                            <input type="text" id="formName" name="name" placeholder="Your name" required autocomplete="name">
+                        </div>
+                        <div class="form-group">
+                            <label for="formEmail">Email Address</label>
+                            <input type="email" id="formEmail" name="email" placeholder="your@email.com" required autocomplete="email">
+                        </div>
+                        <div class="form-group">
+                            <label for="formMessage">Message</label>
+                            <textarea id="formMessage" name="message" rows="5" placeholder="Your message..." required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn--primary btn--full">
+                            <span>Send Message</span>
+                            <i class="fa-solid fa-paper-plane" aria-hidden="true"></i>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer__inner">
+            <p class="footer__text">&copy; 2025 Mpai Mathilda Matsie. Crafted with precision.</p>
+            <div class="footer__links">
+                <a href="#hero" aria-label="Back to top"><i class="fa-solid fa-arrow-up"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Toast Container -->
+    <div class="toast-container" id="toastContainer" aria-live="polite"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
